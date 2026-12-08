@@ -1,0 +1,19 @@
+Pod::Spec.new do |s|
+  s.name                    = 'DocumentReaderNightly'
+  s.version                 = '9.11.7519'
+  s.summary                 = 'Document Reader API framework for fast and accurate data extraction from identity documents'
+  s.license                 = {
+    type: 'commercial',
+    text: <<-LICENSE
+    © 2026 RegulaForensics. All rights reserved.
+    LICENSE
+  }
+  s.homepage                = 'https://regulaforensics.com'
+  s.author                  = { 'RegulaForensics' => 'support@regulaforensics.com' }
+  s.source                  = { http: 'https://pods.regulaforensics.com/Nightly/DocumentReaderNightly/9.11.7519/DocumentReaderNightly-9.11.7519.zip' }
+  s.platform                = :ios
+  s.weak_frameworks         = 'CoreNFC'
+  s.ios.deployment_target   = '16.0'
+  s.ios.vendored_frameworks = 'DocumentReader.xcframework'
+  s.dependency                'RegulaCommonTemp', '9.11.3080'
+end
